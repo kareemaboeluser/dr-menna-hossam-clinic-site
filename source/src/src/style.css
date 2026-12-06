@@ -13,7 +13,7 @@
   -webkit-font-smoothing:antialiased; overflow-x:clip; text-align:center;
 }
 .m *,.m *::before,.m *::after{box-sizing:border-box}
-.m h1,.m h2,.m h3,.m p,.m ul,.m li,.m figure,.m figcaption{margin:0;padding:0}
+.m :where(h1,h2,h3,p,ul,li,figure,figcaption){margin:0;padding:0}
 .m ul{list-style:none}
 .m a{color:inherit;text-decoration:none}
 .m :focus-visible{outline:2px solid var(--teal);outline-offset:4px}
